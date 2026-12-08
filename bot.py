@@ -16,7 +16,7 @@ RECEIVER = "917737781986"
 TEMPLATE_NAME = (os.getenv("WHATSAPP_TEMPLATE_NAME") or "").strip()
 TEMPLATE_LANG = os.getenv("WHATSAPP_TEMPLATE_LANG") or "en"
 
-LAST_OFFSET = 826690930  # Code khud update karega
+LAST_OFFSET = 826690936  # Code khud update karega
 # ====================================================
 
 GRAPH = f"https://graph.facebook.com/v23.0/{PHONE_NUMBER_ID}"
